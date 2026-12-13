@@ -1,0 +1,252 @@
+[
+  {
+    "name": "Ana Souza",
+    "email": "ana.souza@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Bruno Lima",
+    "email": "bruno.lima@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Carla Mendes",
+    "email": "carla.mendes@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Diego Alves",
+    "email": "diego.alves@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Eduarda Rocha",
+    "email": "eduarda.rocha@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Felipe Costa",
+    "email": "felipe.costa@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Gabriela Martins",
+    "email": "gabriela.martins@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Henrique Dias",
+    "email": "henrique.dias@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Isabela Ferreira",
+    "email": "isabela.ferreira@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "João Pereira",
+    "email": "joao.pereira@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Karina Ribeiro",
+    "email": "karina.ribeiro@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Lucas Almeida",
+    "email": "lucas.almeida@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Mariana Gomes",
+    "email": "mariana.gomes@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Nicolas Barbosa",
+    "email": "nicolas.barbosa@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Olivia Cardoso",
+    "email": "olivia.cardoso@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Paulo Teixeira",
+    "email": "paulo.teixeira@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Queila Moura",
+    "email": "queila.moura@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Rafael Nunes",
+    "email": "rafael.nunes@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Sabrina Castro",
+    "email": "sabrina.castro@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Tiago Freitas",
+    "email": "tiago.freitas@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Ursula Pinto",
+    "email": "ursula.pinto@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Vinicius Araujo",
+    "email": "vinicius.araujo@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Wesley Monteiro",
+    "email": "wesley.monteiro@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Ximena Correia",
+    "email": "ximena.correia@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Yasmin Batista",
+    "email": "yasmin.batista@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Zeca Vieira",
+    "email": "zeca.vieira@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Amanda Lopes",
+    "email": "amanda.lopes@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Bernardo Ramos",
+    "email": "bernardo.ramos@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Camila Duarte",
+    "email": "camila.duarte@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Daniel Farias",
+    "email": "daniel.farias@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Elisa Campos",
+    "email": "elisa.campos@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Fabio Moreira",
+    "email": "fabio.moreira@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Giovana Rezende",
+    "email": "giovana.rezende@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Hugo Santana",
+    "email": "hugo.santana@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Ingrid Matos",
+    "email": "ingrid.matos@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Jorge Cunha",
+    "email": "jorge.cunha@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Larissa Prado",
+    "email": "larissa.prado@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Marcelo Fonseca",
+    "email": "marcelo.fonseca@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Natalia Brito",
+    "email": "natalia.brito@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Otavio Siqueira",
+    "email": "otavio.siqueira@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Patricia Lacerda",
+    "email": "patricia.lacerda@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Renato Viana",
+    "email": "renato.viana@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Sofia Andrade",
+    "email": "sofia.andrade@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Thales Peixoto",
+    "email": "thales.peixoto@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Valeria Sales",
+    "email": "valeria.sales@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "William Rangel",
+    "email": "william.rangel@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Bianca Torres",
+    "email": "bianca.torres@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Caio Nogueira",
+    "email": "caio.nogueira@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Debora Leal",
+    "email": "debora.leal@teste.com",
+    "password": "senha123"
+  },
+  {
+    "name": "Enzo Macedo",
+    "email": "enzo.macedo@teste.com",
+    "password": "senha123"
+  }
+]

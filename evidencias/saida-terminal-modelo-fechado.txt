@@ -1,0 +1,123 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: tests/compra-modelo-fechado.js
+ web dashboard: http://127.0.0.1:5665
+        output: csv (reports/resultado-modelo-fechado.csv)
+
+     scenarios: (100.00%) 1 scenario, 20 max VUs, 3m40s max duration (incl. graceful stop):
+              * compra_modelo_fechado: Up to 20 looping VUs for 3m30s over 3 stages (gracefulRampDown: 10s, gracefulStop: 30s)
+
+  █ THRESHOLDS 
+
+    get_orders_duration
+    ✓ 'avg<400' avg=60.54ms
+
+    get_orders_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+    get_products_duration
+    ✓ 'avg<400' avg=59.96ms
+
+    get_products_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+    get_search_products_duration
+    ✓ 'avg<400' avg=63.46ms
+
+    get_search_products_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+    http_req_duration
+    ✓ 'avg<400' avg=40.55ms
+
+    http_req_failed
+    ✗ 'rate<0.01' rate=10.75%
+
+    post_cart_items_duration
+    ✓ 'avg<400' avg=2.54ms
+
+    post_cart_items_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+    post_login_duration
+    ✓ 'avg<400' avg=15.04ms
+
+    post_login_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+    post_orders_duration
+    ✓ 'avg<400' avg=59.63ms
+
+    post_orders_failed
+    ✗ 'rate<0.01' rate=75.28%
+
+    post_register_duration
+    ✓ 'avg<400' avg=22.65ms
+
+    post_register_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 2848   12.979259/s
+    checks_succeeded...: 90.58% 2580 out of 2848
+    checks_failed......: 9.41%  268 out of 2848
+
+    ✓ Post Register - status code deve ser 201
+    ✓ Post Login - status code deve ser 200
+    ✓ Post Login - deve retornar o token
+    ✓ Get Products - status code deve ser 200
+    ✓ Get Search Products - status code deve ser 200
+    ✓ Post Cart Items - status code deve ser 201
+    ✗ Post Orders - status code deve ser 201
+      ↳  24% — ✓ 88 / ✗ 268
+    ✓ Get Orders - status code deve ser 200
+
+    CUSTOM
+    get_orders_duration............: avg=60.54ms min=50.66ms med=60.19ms max=85.44ms p(90)=67.18ms p(95)=68.51ms
+    get_orders_failed..............: 0.00%  0 out of 356
+    get_orders_reqs................: 356    1.622407/s
+    get_products_duration..........: avg=59.96ms min=49.69ms med=59.33ms max=90.04ms p(90)=66.24ms p(95)=67.83ms
+    get_products_failed............: 0.00%  0 out of 356
+    get_products_reqs..............: 356    1.622407/s
+    get_search_products_duration...: avg=63.46ms min=50.87ms med=63.19ms max=89.78ms p(90)=70.65ms p(95)=71.79ms
+    get_search_products_failed.....: 0.00%  0 out of 356
+    get_search_products_reqs.......: 356    1.622407/s
+    pedidos_criados................: 88     0.401045/s
+    post_cart_items_duration.......: avg=2.54ms  min=0s      med=2.3ms   max=20.97ms p(90)=3.57ms  p(95)=4.07ms 
+    post_cart_items_failed.........: 0.00%  0 out of 356
+    post_cart_items_reqs...........: 356    1.622407/s
+    post_login_duration............: avg=15.04ms min=13.05ms med=14.32ms max=29.47ms p(90)=15.82ms p(95)=18.52ms
+    post_login_failed..............: 0.00%  0 out of 356
+    post_login_reqs................: 356    1.622407/s
+    post_orders_duration...........: avg=59.63ms min=51.35ms med=58.99ms max=78.96ms p(90)=66.16ms p(95)=67.09ms
+    post_orders_failed.............: 75.28% 268 out of 356
+    post_orders_reqs...............: 356    1.622407/s
+    post_register_duration.........: avg=22.65ms min=13.62ms med=22.75ms max=49.54ms p(90)=27.29ms p(95)=29.93ms
+    post_register_failed...........: 0.00%  0 out of 356
+    post_register_reqs.............: 356    1.622407/s
+
+    HTTP
+    http_req_duration..............: avg=40.55ms min=0s      med=54.19ms max=90.04ms p(90)=65.92ms p(95)=67.88ms
+      { expected_response:true }...: avg=38.24ms min=0s      med=52.52ms max=90.04ms p(90)=65.81ms p(95)=68.04ms
+    http_req_failed................: 10.75% 268 out of 2492
+    http_reqs......................: 2492   11.356852/s
+
+    EXECUTION
+    iteration_duration.............: avg=10.4s   min=6.93s   med=10.39s  max=13.59s  p(90)=12.08s  p(95)=12.51s 
+    iterations.....................: 355    1.61785/s
+    vus............................: 1      min=0           max=20
+    vus_max........................: 20     min=20          max=20
+
+    NETWORK
+    data_received..................: 3.4 MB 16 kB/s
+    data_sent......................: 529 kB 2.4 kB/s
+
+compra_modelo_fechado ✓ [ 100% ] 00/20 VUs  3m30s
+time="2026-12-13T10:50:39-03:00" level=error msg="thresholds on metrics 'http_req_failed, post_orders_failed' have been crossed"

@@ -1,0 +1,5 @@
+node_modules/
+
+# saídas brutas do k6 (--out csv / --out json), ficam grandes
+reports/*.csv
+reports/*.json
