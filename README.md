@@ -229,7 +229,7 @@ Com a carga destes testes, encontrei quatro endpoints que não cumprem o SLO (m�
 
 Os demais endpoints ficaram dentro do SLO nas duas execuções. `GET /products/:id`, por exemplo, teve média de 1,59 ms no mesmo teste em que a listagem passou de 700 ms.
 
-O documento com as evidências (requisições, saída do terminal, prints do dashboard e a análise por faixa de carga) está em [evidencias/relatorio-bonus.md](evidencias/relatorio-bonus.md).
+O documento com as evidências (requisições, saída do terminal, prints do dashboard e a análise por faixa de carga) está em [evidencias/relatorio-bonus.md](evidencias/relatorio-bonus.md). A mesma versão em HTML, com os prints e a saída do terminal embutidos num arquivo só, está em [evidencias/relatorio-bonus.html](evidencias/relatorio-bonus.html).
 
 ## Referências
 
